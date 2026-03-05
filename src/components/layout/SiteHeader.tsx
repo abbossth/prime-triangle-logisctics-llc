@@ -13,7 +13,7 @@ export function SiteHeader() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40 border-b border-slate-800/60 bg-slate-950/80 backdrop-blur">
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-slate-900/70 bg-gradient-to-b from-slate-950/95 via-slate-950/90 to-slate-900/90 shadow-[0_12px_30px_rgba(15,23,42,0.6)] backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6 lg:px-8">
         <a
           href="#home"
@@ -41,7 +41,7 @@ export function SiteHeader() {
           </div>
         </a>
 
-        <nav className="hidden items-center gap-8 text-sm font-medium text-slate-100 md:flex">
+        <nav className="hidden items-center gap-8 text-xs font-medium uppercase tracking-[0.18em] text-slate-100 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}

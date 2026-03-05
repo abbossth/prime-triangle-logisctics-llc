@@ -20,17 +20,17 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="bg-slate-950 pb-16 pt-10 text-slate-50 md:pb-20 md:pt-16"
+      className="bg-slate-100 pb-16 pt-10 text-slate-900 md:pb-20 md:pt-16"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6 lg:px-8">
         <div className="text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.35em] text-sky-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.35em] text-sky-700">
             Our Services
           </p>
           <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
             Structured Transport For Every Load
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-sm text-slate-300 sm:text-base">
+          <p className="mx-auto mt-3 max-w-2xl text-sm text-slate-600 sm:text-base">
             Whether you&apos;re moving a single unit or orchestrating a
             multi-state rollout, Prime Triangle designs routes and schedules
             around your business.
@@ -41,13 +41,13 @@ export function ServicesSection() {
           {services.map((service) => (
             <article
               key={service.id}
-              className="group flex flex-col rounded-2xl border border-slate-800 bg-gradient-to-b from-slate-900/80 to-slate-950/80 p-6 shadow-[0_18px_40px_rgba(15,23,42,0.7)] transition hover:-translate-y-1 hover:border-sky-500/60 hover:shadow-sky-900/60"
+              className="group flex flex-col rounded-2xl border border-slate-200 bg-white/90 p-6 shadow-[0_18px_30px_rgba(15,23,42,0.15)] transition hover:-translate-y-1 hover:border-sky-400/70 hover:shadow-[0_20px_40px_rgba(30,64,175,0.35)]"
             >
               <ServiceIcon type={service.icon} />
-              <h3 className="mt-4 text-lg font-semibold text-slate-50">
+              <h3 className="mt-4 text-lg font-semibold text-slate-900">
                 {service.title}
               </h3>
-              <p className="mt-2 text-sm text-slate-300">
+              <p className="mt-2 text-sm text-slate-600">
                 {service.description}
               </p>
             </article>

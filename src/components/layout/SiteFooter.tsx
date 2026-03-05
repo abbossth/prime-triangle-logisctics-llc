@@ -2,7 +2,7 @@ export function SiteFooter() {
   return (
     <footer
       id="contact"
-      className="border-t border-slate-800/60 bg-slate-950 py-8 text-sm text-slate-400"
+      className="border-t border-slate-800/60 bg-slate-950 py-8 text-xs text-slate-400 md:text-sm"
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 md:flex-row md:items-center md:justify-between md:px-6 lg:px-8">
         <div>
